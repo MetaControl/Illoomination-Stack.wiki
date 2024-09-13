@@ -1,4 +1,4 @@
-# Illoomintion-Stack - Project Development Guidebook
+# Illoomination-Stack - Project Development Guidebook
 
 ## Overview
 This guide outlines the development of a dual VPS solution, integrating **Medusa** for backend eCommerce management and **WordPress + Bricks Builder** for the frontend. Key features include a dynamic product assembly system, optimized caching, geolocation-based pricing, custom discount structures, membership, and gamification systems.
