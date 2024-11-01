@@ -1,17 +1,17 @@
-# Project Checkpoint: API Security & Integration between Medusa and WordPress on Kubernetes
+# Project Checkpoint: API Security & Integration between Medusa and Nuxt.js on Kubernetes
 
 ### Goal:
-Secure the integration between **Medusa** and **WordPress** within a **Kubernetes (K8s)** environment by disabling the **REST API** for security reasons, while maintaining efficient communication using **GraphQL**. Explore solutions at the tech stack level to ensure a secure and seamless connection between the two systems.
+Secure the integration between **Medusa** and **Nuxt.js** within a **Kubernetes (K8s)** environment by disabling the **REST API** for security reasons, while maintaining efficient communication using **GraphQL**. Explore solutions at the tech stack level to ensure a secure and seamless connection between the two systems.
 
 ## Key Considerations:
-- **REST API Disabled**: For enhanced security, REST API will be disabled. Communication between Medusa and WordPress will be established using secure alternatives.
-- **GraphQL as Primary API**: Both Medusa and WordPress support GraphQL, making it the most suitable choice for handling data exchange efficiently while minimizing exposed endpoints.
+- **REST API Disabled**: For enhanced security, REST API will be disabled. Communication between Medusa and Nuxt.js will be established using secure alternatives.
+- **GraphQL as Primary API**: Both Medusa and Nuxt.js support GraphQL, making it the most suitable choice for handling data exchange efficiently while minimizing exposed endpoints.
 
 ## Secure Integration Options:
 
 ### 1. GraphQL API Integration:
    - Use **Medusa's GraphQL plugin** (`@medusajs/graphql`) for querying product data, orders, and other resources.
-   - Install **WPGraphQL** for WordPress to handle API requests on the front-end.
+   - Configure **Nuxt.js** to handle API requests on the front-end using GraphQL.
    - **Advantages**:
      - Fewer exposed endpoints, minimizing security risks.
      - Optimized data payloads with only necessary data being queried.
@@ -27,7 +27,7 @@ Secure the integration between **Medusa** and **WordPress** within a **Kubernete
      - Provides detailed monitoring and logging of API traffic.
 
 ### 3. Private Network or Kubernetes Network Policies:
-   - Deploy both **Medusa** and **WordPress** within the same **Kubernetes cluster** or configure **Kubernetes Network Policies** to limit communication strictly between the required services.
+   - Deploy both **Medusa** and **Nuxt.js** within the same **Kubernetes cluster** or configure **Kubernetes Network Policies** to limit communication strictly between the required services.
    - This ensures that the APIs are accessible only internally within the cluster, safeguarding against external threats.
    - **Advantages**:
      - Secure communication confined to internal services, reducing attack surface.
@@ -35,19 +35,19 @@ Secure the integration between **Medusa** and **WordPress** within a **Kubernete
 
 ### 4. JWT Authentication:
    - Implement **JWT (JSON Web Tokens)** for authenticating API requests.
-   - Both Medusa and WordPress can integrate JWTs to handle authorized API traffic only.
+   - Both Medusa and Nuxt.js can integrate JWTs to handle authorized API traffic only.
    - **Advantages**:
      - Secure and scalable authentication, ensuring only trusted API requests are processed.
 
 ### 5. Mutual TLS (mTLS):
-   - Enable **mutual TLS (mTLS)** for API communication between Medusa and WordPress.
+   - Enable **mutual TLS (mTLS)** for API communication between Medusa and Nuxt.js.
    - Both client and server verify each other’s identity through certificates.
    - **Advantages**:
      - Ensures strong encryption and authentication for all communication.
      - Suitable for scenarios requiring high security for data transfer.
 
 ## Conclusion:
-To secure the integration between Medusa and WordPress within the Kubernetes environment while using GraphQL:
+To secure the integration between Medusa and Nuxt.js within the Kubernetes environment while using GraphQL:
 - **GraphQL APIs** will replace REST APIs for safe data exchange.
 - Implementing an **API Gateway** as a Kubernetes Ingress Controller, **private network policies**, **JWT authentication**, or **mTLS** provides additional layers of security, ensuring the systems remain secure without sacrificing performance.
 
