@@ -1,0 +1,1 @@
+# Setting up Nuxt.js on Vercel
