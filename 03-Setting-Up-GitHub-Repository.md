@@ -1,0 +1,133 @@
+# Step-by-Step Guide to Setting Up GitHub Repository and Adding It as a Project
+
+## Introduction
+In this guide, we'll set up a **GitHub repository** to manage all the code for our e-commerce project and add it as a **GitHub Project** to track the development process. This will help us maintain an organized workflow and document progress effectively.
+
+### Prerequisites
+- **GitHub Account**: You must have a GitHub account and access to create repositories.
+- **GitHub Pro Account**: If you have a GitHub Pro account, we can leverage some of the Pro features, like advanced project management.
+
+---
+
+## Step 1: Create the GitHub Repository
+
+1. **Log in to GitHub**
+   - Go to [github.com](https://github.com) and log in to your GitHub account.
+
+2. **Create a New Repository**
+   - In the top-right corner, click on the **+** icon and select **New repository**.
+
+3. **Repository Settings**
+   - **Repository Name**: Choose a descriptive name, like `ecommerce-k8s-nuxt-medusa`.
+   - **Description**: Add a brief description, e.g., "E-commerce store using Medusa, Nuxt.js, Kubernetes, and Vercel."
+   - **Public or Private**: Set the repository to **private** initially so you can control access.
+   - **Initialize the Repository**: Check the box for **Add a README file** to provide an overview.
+
+4. **Create the Repository**
+   - Click **Create repository**.
+
+---
+
+## Step 2: Add Essential Files
+
+1. **README.md**
+   - **Edit README.md** to provide a comprehensive overview of the project, its goals, technologies, and setup instructions.
+
+2. **.gitignore**
+   - Click **Add file** > **Create new file** and name it `.gitignore`. Use the following content to exclude common files and folders:
+   ```
+   node_modules
+   .DS_Store
+   .env
+   dist
+   coverage
+   ``
+
+3. **LICENSE (Optional)**
+   - If this project will be open source eventually, add a **LICENSE** file (e.g., MIT license) to define how others can use the code.
+
+---
+
+## Step 3: Clone the Repository Locally
+
+1. **Clone the Repository**
+   - Open your terminal and run:
+   ```bash
+   git clone https://github.com/YOUR_USERNAME/ecommerce-k8s-nuxt-medusa.git
+   ```
+   - Replace `YOUR_USERNAME` with your GitHub username.
+
+2. **Navigate to the Project Folder**
+   ```bash
+   cd ecommerce-k8s-nuxt-medusa
+   ```
+
+3. **Create Branches for Development**
+   - Create a branch for working on different sections of the project:
+   ```bash
+   git checkout -b setup-frontend
+   git checkout -b setup-backend
+   ```
+
+---
+
+## Step 4: Set Up GitHub Project Board
+
+1. **Navigate to the Repository**
+   - Go to the newly created repository on GitHub.
+
+2. **Go to the Projects Tab**
+   - Click on the **Projects** tab near the top of the repository page.
+
+3. **Create a New Project**
+   - Click **Create a project**.
+   - **Project Name**: Use something like `E-commerce Development Board`.
+   - **Template**: Choose **Basic Kanban** to keep track of tasks (To do, In Progress, Done).
+
+4. **Add Columns and Cards**
+   - Add columns such as **Backlog**, **In Progress**, **Review**, **Completed**.
+   - Create cards to define tasks, like **Set Up Nuxt.js Frontend**, **Deploy Backend on Kubernetes**, **Add Payment Gateway**, etc.
+
+---
+
+## Step 5: Link Issues to the Project Board
+
+1. **Create Issues**
+   - Go to the **Issues** tab in your repository and click on **New issue**.
+   - Create issues for tasks that need to be completed, e.g., **Configure Kubernetes Cluster**.
+
+2. **Add Issues to Project Board**
+   - While creating an issue, use the **Projects** dropdown to add it to the **E-commerce Development Board**.
+   - Alternatively, drag and drop the issues from the **Issues** page onto the project board.
+
+---
+
+## Step 6: Add Wiki for Documentation
+
+1. **Enable Wiki**
+   - Go to the **Wiki** tab in your repository.
+   - Click **Create the first page**.
+
+2. **Create an Overview Page**
+   - Add an overview page that provides essential information about the project.
+   - Add pages like **Development Setup**, **Deployment Guide**, **API Documentation**, etc., to provide comprehensive documentation throughout the project.
+
+---
+
+## Step 7: Set Up Repository Permissions
+
+1. **Manage Access**
+   - In your repository, click on **Settings** > **Manage access**.
+   - Add collaborators or teams who will contribute to the project.
+
+2. **Assign Permissions**
+   - Assign permissions such as **Read**, **Write**, or **Admin**, based on their roles in the project.
+
+---
+
+## Summary
+By following these steps, you'll have a **GitHub repository** fully set up with essential files, a **project board** to manage the tasks, and a **Wiki** to document all processes. This setup will allow for organized development, comprehensive documentation, and clear visibility of the project’s progress.
+
+### Next Steps
+- Start working on the **frontend setup** using Nuxt.js and deploy it on Vercel.
+- Document the process in the Wiki as you go, and update the project board to track progress.
