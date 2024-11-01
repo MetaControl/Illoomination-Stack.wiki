@@ -5,7 +5,7 @@ In this guide, we'll set up a **GitHub repository** to manage all the code for o
 
 ### Prerequisites
 - **GitHub Account**: You must have a GitHub account and access to create repositories.
-- **GitHub Pro Account**: If you have a GitHub Pro account, we can leverage some of the Pro features, like advanced project management.
+- **GitHub Pro Account**: Since you have a GitHub Pro account, we'll leverage some of the Pro features, like advanced project management.
 
 ---
 
@@ -20,7 +20,7 @@ In this guide, we'll set up a **GitHub repository** to manage all the code for o
 3. **Repository Settings**
    - **Repository Name**: Choose a descriptive name, like `ecommerce-k8s-nuxt-medusa`.
    - **Description**: Add a brief description, e.g., "E-commerce store using Medusa, Nuxt.js, Kubernetes, and Vercel."
-   - **Public or Private**: Set the repository to **private** initially so you can control access.
+   - **Public or Private**: Set the repository to **public** if you want others to be able to easily fork and contribute. Otherwise, you can keep it **private** initially and make it public later.
    - **Initialize the Repository**: Check the box for **Add a README file** to provide an overview.
 
 4. **Create the Repository**
@@ -41,16 +41,47 @@ In this guide, we'll set up a **GitHub repository** to manage all the code for o
    .env
    dist
    coverage
-   ``
+   ```
 
 3. **LICENSE (Optional)**
-   - If this project will be open source eventually, add a **LICENSE** file (e.g., MIT license) to define how others can use the code.
+   - If this project will be open source, add a **LICENSE** file (e.g., MIT license) to define how others can use the code.
 
 ---
 
-## Step 3: Clone the Repository Locally
+## Step 3: Forking and Cloning the Repository
 
-1. **Clone the Repository**
+### **For External Users Who Want to Use the Project**
+If others want to work off from your project, they should follow these instructions:
+
+1. **Fork the Repository**
+   - Go to the repository page on GitHub.
+   - Click the **Fork** button at the top-right corner to create their own copy of the repository under their GitHub account.
+
+2. **Clone the Forked Repository**
+   - Open their terminal and run:
+   ```bash
+   git clone https://github.com/THEIR_USERNAME/ecommerce-k8s-nuxt-medusa.git
+   ```
+   - Replace `THEIR_USERNAME` with their GitHub username.
+
+3. **Navigate to the Project Folder**
+   ```bash
+   cd ecommerce-k8s-nuxt-medusa
+   ```
+
+4. **Sync Updates from the Original Repository** (Optional)
+   - Set the original repository as the upstream to sync future updates:
+   ```bash
+   git remote add upstream https://github.com/YOUR_USERNAME/ecommerce-k8s-nuxt-medusa.git
+   ```
+   - Pull updates from the upstream repository to keep the forked repository up to date:
+   ```bash
+   git pull upstream main
+   ```
+
+### **For You or Collaborators with Direct Access**
+
+1. **Clone the Repository Locally**
    - Open your terminal and run:
    ```bash
    git clone https://github.com/YOUR_USERNAME/ecommerce-k8s-nuxt-medusa.git
