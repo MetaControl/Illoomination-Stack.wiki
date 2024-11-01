@@ -156,3 +156,110 @@ By following these steps, you will have successfully deployed the **Nuxt.js fron
 ### Next Steps
 - Connect the **Nuxt.js frontend** to the **Medusa backend** once it's set up on Kubernetes.
 - Document this process in your GitHub Wiki and update your project board to reflect the latest progress.
+
+
+---
+
+# Adding Nuxt.js to Your GitHub Repository Without Local Setup
+
+If you don't want to do any local setup, you can still add **Nuxt.js** to your GitHub repository using various online tools. Here are a few different methods to achieve that:
+
+---
+
+## Method 1: Using GitHub Web Interface
+
+1. **Create a New Repository on GitHub**:
+   - Go to [GitHub](https://github.com) and create a new repository.
+
+2. **Add Files Using GitHub Web Interface**:
+   - Click on **"Add file"** > **"Create new file"** to manually create each file needed for the Nuxt.js project.
+   - This process is quite tedious since there are many files and folders involved in a Nuxt.js project, but it’s a way to proceed entirely online.
+
+3. **Create Key Directories and Files**:
+   - You will need to create critical files like `nuxt.config.js`, `package.json`, and directories like `pages/`, `components/`, etc.
+   - Use **boilerplate code** from the Nuxt.js documentation to manually create the files.
+
+---
+
+## Method 2: Gitpod - Online IDE
+
+**Gitpod** is an online IDE that integrates directly with GitHub. This is a great option if you want a full development environment without installing anything locally.
+
+1. **Install Gitpod Extension**:
+   - Install the **Gitpod Chrome or Firefox extension** to make working with GitHub easier.
+
+2. **Open Gitpod From GitHub**:
+   - Navigate to your GitHub repository.
+   - Click on the **Gitpod** button (or add `gitpod.io/#` before the GitHub URL, e.g., `https://gitpod.io/#https://github.com/YOUR_USERNAME/repository-name`).
+   - Gitpod will open a fully functional development environment in your browser.
+
+3. **Initialize Nuxt.js in Gitpod**:
+   - Run the following command in the terminal provided by Gitpod:
+     ```bash
+     npx create-nuxt-app .
+     ```
+   - Follow the prompts to configure your Nuxt.js application (e.g., project name, CSS framework).
+
+4. **Push Changes to GitHub**:
+   - Use Gitpod's terminal to add, commit, and push changes:
+     ```bash
+     git add .
+     git commit -m "Add Nuxt.js to repository"
+     git push
+     ```
+
+---
+
+## Method 3: Vercel CLI
+
+**Vercel CLI** allows you to create and push projects directly, minimizing the need for local installations.
+
+1. **Open Vercel**:
+   - Go to [Vercel](https://vercel.com) and log in using your **GitHub** credentials.
+
+2. **Create a New Project**:
+   - Click on **"New Project"** and import your GitHub repository.
+   - Vercel provides an editor that you can use to set up your initial project files.
+
+3. **Deploy the Project**:
+   - After setting up the repository and adding Nuxt.js, you can deploy the project directly via the Vercel dashboard.
+
+---
+
+## Method 4: GitHub Codespaces (GitHub Pro Feature)
+
+**GitHub Codespaces** provides an online version of Visual Studio Code that integrates with GitHub and allows cloud-based development.
+
+1. **Navigate to Your Repository**:
+   - Go to your repository page on GitHub.
+
+2. **Create a Codespace**:
+   - Click on the **"Code"** button, then select the **"Codespaces"** tab.
+   - Click **"Create Codespace on main"**.
+
+3. **Initialize Nuxt.js in Codespaces**:
+   - Once in the Codespace environment, run:
+     ```bash
+     npx create-nuxt-app .
+     ```
+   - Configure your Nuxt.js project as prompted.
+
+4. **Commit and Push Changes**:
+   - After setting up Nuxt.js, commit and push your changes:
+     ```bash
+     git add .
+     git commit -m "Initial Nuxt.js setup in Codespaces"
+     git push
+     ```
+
+---
+
+## Summary of Methods
+- **GitHub Web Interface**: Simple but very time-consuming.
+- **Gitpod**: Offers a full online development environment, easy integration with GitHub, and you can use terminal commands directly in the browser.
+- **Vercel CLI**: Allows you to create and edit projects directly online, suitable for deploying without touching your local machine.
+- **GitHub Codespaces**: A cloud-based version of VS Code that is ideal if you have a **GitHub Pro** account, providing a more robust online editing experience.
+
+### Recommendation
+For the easiest setup with zero local installation, I recommend using **Gitpod** or **GitHub Codespaces**. Both options allow you to set up a full Nuxt.js environment, run commands, and push changes back to GitHub without needing to touch a local terminal.
+
