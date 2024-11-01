@@ -1,6 +1,6 @@
 # Comprehensive Project Structure for GitHub Repository
 
-For a successful e-commerce project involving **Nuxt.js** frontend, **Medusa backend**, and **Kubernetes deployment**, your GitHub repository should be well-organized and contain all essential components to make it easy to develop, manage, and scale. Below are the items that should be part of your repository:
+For a successful e-commerce project involving **Nuxt.js** frontend, **Medusa backend**, and **Kubernetes deployment**, your GitHub repository should be well-organized and contain all essential components to make it easy to develop, manage, and scale. Below are the items that should be part of your repository once we went through all the setup steps:
 
 ---
 
