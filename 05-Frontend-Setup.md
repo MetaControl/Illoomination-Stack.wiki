@@ -156,5 +156,3 @@ By following these steps, you will have successfully deployed the **Nuxt.js fron
 ### Next Steps
 - Connect the **Nuxt.js frontend** to the **Medusa backend** once it's set up on Kubernetes.
 - Document this process in your GitHub Wiki and update your project board to reflect the latest progress.
-
-Let me know if you need help connecting the frontend with the backend or if you have questions about Vercel or other aspects of deployment!
