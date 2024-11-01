@@ -4,7 +4,7 @@ This is page mainly used to store personal notes and reminders and are not relev
 
 
 
-THC Colour Palette
+## THC Colour Palette
 
 Light Mode Color Palette:
 
