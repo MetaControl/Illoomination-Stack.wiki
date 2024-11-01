@@ -1,3 +1,11 @@
+This is page mainly used to store personal notes and reminders and are not relevant to the project as a whole.
+
+
+
+
+##THC Colour Palette
+
+```markdown
 Light Mode Color Palette:
 
     Main Elements:
@@ -24,7 +32,8 @@ Light Mode Color Palette:
     Text:
         Body Text: `#1a1a1a` (Off Black)
         Headings: `#1a1a1a` (Off Black)
-
+```
+```markdown
 Dark Mode Color Palette:
 
     Main Elements:
@@ -47,3 +56,4 @@ Dark Mode Color Palette:
         Basket Icon: `#ff8c00` (Darker Orange-Gold)
         Sale Flash & Urgency Elements: `#ff8c00` (Darker Orange-Gold)
         Star Ratings: `#ff8c00` (Muted Gold)
+```
