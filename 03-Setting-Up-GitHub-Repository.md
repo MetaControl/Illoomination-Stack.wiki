@@ -18,7 +18,7 @@ In this guide, we'll set up a **GitHub repository** to manage all the code for o
    - In the top-right corner, click on the **+** icon and select **New repository**.
 
 3. **Repository Settings**
-   - **Repository Name**: Choose a descriptive name, like `ecommerce-k8s-nuxt-medusa`.
+   - **Repository Name**: Choose a descriptive PROJECT_NAME, like `ecommerce-k8s-nuxt-medusa`.
    - **Description**: Add a brief description, e.g., "E-commerce store using Medusa, Nuxt.js, Kubernetes, and Vercel."
    - **Public or Private**: Set the repository to **public** if you want others to be able to easily fork and contribute. Otherwise, you can keep it **private** initially and make it public later.
    - **Initialize the Repository**: Check the box for **Add a README file** to provide an overview.
@@ -50,8 +50,8 @@ In this guide, we'll set up a **GitHub repository** to manage all the code for o
 
 ## Step 3: Forking and Cloning the Repository
 
-### **For External Users Who Want to Use the Project**
-If others want to work off from your project, they should follow these instructions:
+### **For External Users or Yourself Who Want to Use the Project**
+If you, or others want to work off from your (or this/my) project, they should follow these instructions:
 
 1. **Fork the Repository**
    - Go to the repository page on GitHub.
@@ -60,9 +60,9 @@ If others want to work off from your project, they should follow these instructi
 2. **Clone the Forked Repository**
    - Open their terminal and run:
    ```bash
-   git clone https://github.com/THEIR_USERNAME/ecommerce-k8s-nuxt-medusa.git
+   git clone https://github.com/THEIR/YOUR_USERNAME/PROJECT_NAME.git
    ```
-   - Replace `THEIR_USERNAME` with their GitHub username.
+   - Replace `THEIR/YOUR_USERNAME` with their or your GitHub username.
 
 3. **Navigate to the Project Folder**
    ```bash
@@ -72,7 +72,7 @@ If others want to work off from your project, they should follow these instructi
 4. **Sync Updates from the Original Repository** (Optional)
    - Set the original repository as the upstream to sync future updates:
    ```bash
-   git remote add upstream https://github.com/YOUR_USERNAME/ecommerce-k8s-nuxt-medusa.git
+   git remote add upstream https://github.com/YOUR/MY_USERNAME/PROJECT_NAME.git
    ```
    - Pull updates from the upstream repository to keep the forked repository up to date:
    ```bash
@@ -84,7 +84,7 @@ If others want to work off from your project, they should follow these instructi
 1. **Clone the Repository Locally**
    - Open your terminal and run:
    ```bash
-   git clone https://github.com/YOUR_USERNAME/ecommerce-k8s-nuxt-medusa.git
+   git clone https://github.com/YOUR_USERNAME/PROJECT_NAME.git
    ```
    - Replace `YOUR_USERNAME` with your GitHub username.
 
