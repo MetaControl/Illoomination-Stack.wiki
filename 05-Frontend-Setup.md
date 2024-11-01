@@ -10,7 +10,43 @@ In this guide, we'll deploy the **frontend** of our e-commerce project to **Verc
 
 ---
 
-## Step 1: Create a Vercel Account
+## Step 1: Add Nuxt.js to Your GitHub Repository
+
+1. **Set Up Nuxt.js Locally or Via Vercel CLI**
+   - You will need the Nuxt.js project files in your repository. You can either set up Nuxt.js locally and push it to GitHub or use Vercel's CLI to initialize the setup directly.
+
+2. **Initialize Nuxt.js Project**
+   - You can initialize a Nuxt.js project by running:
+     ```bash
+     npx create-nuxt-app ecommerce-k8s-nuxt-medusa
+     ```
+     - You will be prompted to provide information such as the project name, server-side rendering (SSR) or static site generation (SSG), CSS framework, etc.
+     - Select your preferred settings, but SSR is usually the best for an e-commerce site.
+
+3. **Push Nuxt.js Project to GitHub**
+   - After setting up the Nuxt.js project, navigate into the project directory:
+     ```bash
+     cd ecommerce-k8s-nuxt-medusa
+     ```
+   - Initialize a new Git repository:
+     ```bash
+     git init
+     git add .
+     git commit -m "Initial Nuxt.js setup"
+     ```
+   - Add your remote repository and push:
+     ```bash
+     git remote add origin https://github.com/YOUR_USERNAME/ecommerce-k8s-nuxt-medusa.git
+     git branch -M main
+     git push -u origin main
+     ```
+
+4. **Verify Repository Contents**
+   - Ensure that your GitHub repository now has all the Nuxt.js files, including `nuxt.config.js`, `pages/`, `components/`, and `package.json`.
+
+---
+
+## Step 2: Create a Vercel Account
 
 1. **Sign Up or Log In to Vercel**
    - Go to [vercel.com](https://vercel.com) and **sign up** or **log in**.
@@ -22,7 +58,7 @@ In this guide, we'll deploy the **frontend** of our e-commerce project to **Verc
 
 ---
 
-## Step 2: Import Your GitHub Repository
+## Step 3: Import Your GitHub Repository
 
 1. **Click "New Project"**
    - Once logged in to Vercel, click the **New Project** button.
@@ -37,7 +73,7 @@ In this guide, we'll deploy the **frontend** of our e-commerce project to **Verc
 
 ---
 
-## Step 3: Configure the Nuxt.js Project
+## Step 4: Configure the Nuxt.js Project
 
 1. **Framework Detection**
    - Vercel will automatically detect that you are using **Nuxt.js** and will apply the appropriate settings.
@@ -54,7 +90,7 @@ In this guide, we'll deploy the **frontend** of our e-commerce project to **Verc
 
 ---
 
-## Step 4: Deploy the Project
+## Step 5: Deploy the Project
 
 1. **Click Deploy**
    - Once everything is configured, click **Deploy**.
@@ -69,7 +105,7 @@ In this guide, we'll deploy the **frontend** of our e-commerce project to **Verc
 
 ---
 
-## Step 5: Link a Custom Domain (Optional)
+## Step 6: Link a Custom Domain (Optional)
 
 1. **Go to Domains Tab**
    - In your Vercel project dashboard, click on the **Domains** tab.
@@ -85,7 +121,7 @@ In this guide, we'll deploy the **frontend** of our e-commerce project to **Verc
 
 ---
 
-## Step 6: Testing the Deployment
+## Step 7: Testing the Deployment
 
 1. **Access the Live URL**
    - Use the URL provided by Vercel to access the live version of your Nuxt.js frontend.
@@ -101,7 +137,7 @@ In this guide, we'll deploy the **frontend** of our e-commerce project to **Verc
 
 ---
 
-## Step 7: Redeploy After Code Updates
+## Step 8: Redeploy After Code Updates
 
 1. **Push Changes to GitHub**
    - Any changes you make to the frontend (e.g., updates to Nuxt components) should be committed and pushed to GitHub.
@@ -120,3 +156,5 @@ By following these steps, you will have successfully deployed the **Nuxt.js fron
 ### Next Steps
 - Connect the **Nuxt.js frontend** to the **Medusa backend** once it's set up on Kubernetes.
 - Document this process in your GitHub Wiki and update your project board to reflect the latest progress.
+
+Let me know if you need help connecting the frontend with the backend or if you have questions about Vercel or other aspects of deployment!
