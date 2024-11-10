@@ -1,6 +1,6 @@
 # Learning Path: From Zero to Full Deployment for Setting Up Illoomination Stack
 
-This learning path is designed for someone starting with **no coding or server knowledge** but aiming to set up a complete, functional, and scalable e-commerce platform based on the **Illoomination Stack** as defined in the SRS. Below is a list of all the skills and topics one needs to learn, presented in a **logical order** that builds on previously acquired skills.
+This learning path is designed for someone starting with **no coding or server knowledge** but aiming to set up a complete, functional, and scalable e-commerce platform based on the **Illoomination Stack** as defined in the [SRS](https://github.com/MetaControl/Illoomination-Stack/wiki/01.3-Software-Requirements-Specification-(SRS)). Below is a list of all the skills and topics one needs to learn, presented in a **logical order** that builds on previously acquired skills.
 
 ## 1. Introduction to Web Development Basics
 - **HTML**: Learn the fundamentals of structuring web content using HTML tags.
